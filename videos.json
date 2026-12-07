@@ -2,6 +2,42 @@
   "versao": 1,
   "videos": [
     {
+      "guia": "acesso-contador",
+      "tipo": "video",
+      "id": "hKZ2chlWzBE",
+      "titulo": "Acesso do contador: convidar e revogar"
+    },
+    {
+      "guia": "acesso-contador",
+      "tipo": "video",
+      "id": "YopTYUT1UBU",
+      "titulo": "Portal do contador: entrar e escolher a empresa"
+    },
+    {
+      "guia": "acesso-contador",
+      "tipo": "video",
+      "id": "kAMbZHZvh-o",
+      "titulo": "Portal do contador: baixar os XMLs do cliente"
+    },
+    {
+      "guia": "acesso-contador",
+      "tipo": "video",
+      "id": "ANQ7yuiheS4",
+      "titulo": "Portal do contador: notas fiscais da empresa"
+    },
+    {
+      "guia": "acesso-contador",
+      "tipo": "video",
+      "id": "wLd82s9xgjI",
+      "titulo": "Portal do contador: notas de terceiros"
+    },
+    {
+      "guia": "agenda",
+      "tipo": "video",
+      "id": "lnCZ1RRXch4",
+      "titulo": "Agenda de ordens de serviço: marcar e remarcar"
+    },
+    {
       "guia": "ajuda-e-tutoriais",
       "tipo": "video",
       "id": "TuEfzdufX4M",
@@ -38,6 +74,12 @@
       "titulo": "Baixa de contas a receber em detalhe"
     },
     {
+      "guia": "balancete",
+      "tipo": "video",
+      "id": "y-JGwSs81_c",
+      "titulo": "Balancete: o saldo de todas as contas"
+    },
+    {
       "guia": "boletos",
       "tipo": "video",
       "id": "T-ZU7hhcPho",
@@ -68,6 +110,12 @@
       "titulo": "Fechamento de caixa pelo ERP: conferir e fechar o turno"
     },
     {
+      "guia": "campos-obrigatorios-do-cadastro-de-pessoa",
+      "tipo": "video",
+      "id": "-mMPPqihqCw",
+      "titulo": "Limite de crédito: cadastrar e vender a prazo"
+    },
+    {
       "guia": "cartoes-a-receber",
       "tipo": "video",
       "id": "yg1vupxLOwM",
@@ -92,10 +140,34 @@
       "titulo": "Cadastrar um produto kit"
     },
     {
+      "guia": "categorias-plano",
+      "tipo": "video",
+      "id": "bfMSMRKClvI",
+      "titulo": "Plano de contas: as contas que classificam o dinheiro"
+    },
+    {
       "guia": "certificado-digital",
       "tipo": "video",
       "id": "ViDw_N8j2-I",
       "titulo": "Certificado digital e configuração de notas"
+    },
+    {
+      "guia": "chamado",
+      "tipo": "video",
+      "id": "KLVHKebHulQ",
+      "titulo": "Chamado com protocolo: atender o cliente pelo CRM"
+    },
+    {
+      "guia": "chamados",
+      "tipo": "video",
+      "id": "KLVHKebHulQ",
+      "titulo": "Chamado com protocolo: atender o cliente pelo CRM"
+    },
+    {
+      "guia": "cheques-e-recibos",
+      "tipo": "video",
+      "id": "Q_tqjjxE5SM",
+      "titulo": "Cheques: recebidos e emitidos"
     },
     {
       "guia": "cmv-contabil",
@@ -122,6 +194,12 @@
       "titulo": "Fechamento de caixa pelo ERP: conferir e fechar o turno"
     },
     {
+      "guia": "configuracao-atendimento",
+      "tipo": "video",
+      "id": "KLVHKebHulQ",
+      "titulo": "Chamado com protocolo: atender o cliente pelo CRM"
+    },
+    {
       "guia": "configuracao-dfe",
       "tipo": "video",
       "id": "ViDw_N8j2-I",
@@ -132,6 +210,12 @@
       "tipo": "video",
       "id": "WLq61_EcdJ8",
       "titulo": "Emitir a NFC-e: a nota fiscal de consumidor"
+    },
+    {
+      "guia": "consignacao",
+      "tipo": "video",
+      "id": "Z2oe563ZhrE",
+      "titulo": "Consignação: entregar, acertar e cobrar"
     },
     {
       "guia": "consulta-nfse",
@@ -146,6 +230,12 @@
       "titulo": "Cancelar uma NFS-e"
     },
     {
+      "guia": "consulta-nfse",
+      "tipo": "video",
+      "id": "jGjSv6A-e_w",
+      "titulo": "Portal do contador: notas de serviço emitidas"
+    },
+    {
       "guia": "consulta-vendas",
       "tipo": "video",
       "id": "6XHy3RCfo-o",
@@ -156,6 +246,12 @@
       "tipo": "video",
       "id": "WLq61_EcdJ8",
       "titulo": "Emitir a NFC-e: a nota fiscal de consumidor"
+    },
+    {
+      "guia": "contas-bancarias",
+      "tipo": "video",
+      "id": "KNUblWh872Q",
+      "titulo": "Contas financeiras: os bancos da empresa"
     },
     {
       "guia": "contas-pagar",
@@ -204,6 +300,12 @@
       "tipo": "video",
       "id": "rHH7lo9UI6A",
       "titulo": "Cotação de compra: pedir preço a vários fornecedores"
+    },
+    {
+      "guia": "curva-abc",
+      "tipo": "video",
+      "id": "hv5sFxfwIFQ",
+      "titulo": "Curva ABC: o que concentra o faturamento"
     },
     {
       "guia": "departamento-fiscal",
@@ -260,6 +362,24 @@
       "titulo": "Imprimir: impressoras e fila de impressão"
     },
     {
+      "guia": "financeiro-cadastros-apoio",
+      "tipo": "video",
+      "id": "bfMSMRKClvI",
+      "titulo": "Plano de contas: as contas que classificam o dinheiro"
+    },
+    {
+      "guia": "financeiro-cadastros-apoio",
+      "tipo": "video",
+      "id": "VQCTQIs_TOU",
+      "titulo": "Forma de pagamento a prazo: boleto e condições"
+    },
+    {
+      "guia": "fluxo-caixa",
+      "tipo": "video",
+      "id": "_-mZKiQQ-YQ",
+      "titulo": "Movimento da gaveta: o que entrou e saiu dos caixas"
+    },
+    {
       "guia": "fluxo-projetado",
       "tipo": "video",
       "id": "xkcxk1-kWPY",
@@ -276,6 +396,12 @@
       "tipo": "video",
       "id": "dS40dxrsh68",
       "titulo": "Monitor de atendimentos: o dia do salão numa tela"
+    },
+    {
+      "guia": "gerencia-ordem-servico",
+      "tipo": "video",
+      "id": "IofaAcWw3lI",
+      "titulo": "Monitor de ordens de serviço: o andamento numa tela"
     },
     {
       "guia": "gnre-configuracao-por-uf",
@@ -326,10 +452,34 @@
       "titulo": "Configurar o layout das etiquetas"
     },
     {
+      "guia": "leads",
+      "tipo": "video",
+      "id": "7x9MgFKloms",
+      "titulo": "Leads do CRM: cadastrar e trabalhar uma oportunidade"
+    },
+    {
+      "guia": "leads",
+      "tipo": "video",
+      "id": "MHfCx9a-wZY",
+      "titulo": "Monitor de leads: o funil do CRM numa tela"
+    },
+    {
       "guia": "livro-caixa",
       "tipo": "video",
       "id": "-xZOmNfN010",
       "titulo": "Relatórios financeiros: livro caixa e movimentação"
+    },
+    {
+      "guia": "livro-diario",
+      "tipo": "video",
+      "id": "O8qdZrNKY8M",
+      "titulo": "Livro diário: os lançamentos em ordem de data"
+    },
+    {
+      "guia": "livro-razao",
+      "tipo": "video",
+      "id": "zCWQo1ObMxs",
+      "titulo": "Livro razão: o movimento de cada conta"
     },
     {
       "guia": "manifestacao-dfe",
@@ -342,6 +492,12 @@
       "tipo": "video",
       "id": "6UFEPttW28E",
       "titulo": "Manifestação de DF-e: manifestar e dar entrada na nota"
+    },
+    {
+      "guia": "manifestacao-dfe",
+      "tipo": "video",
+      "id": "wLd82s9xgjI",
+      "titulo": "Portal do contador: notas de terceiros"
     },
     {
       "guia": "mdfe",
@@ -402,6 +558,18 @@
       "tipo": "video",
       "id": "rLqdsvp7Kqk",
       "titulo": "Cancelar uma NFS-e"
+    },
+    {
+      "guia": "nfse",
+      "tipo": "video",
+      "id": "jGjSv6A-e_w",
+      "titulo": "Portal do contador: notas de serviço emitidas"
+    },
+    {
+      "guia": "nfse-recebidas",
+      "tipo": "video",
+      "id": "UvjWjs1Iugw",
+      "titulo": "Portal do contador: serviços tomados"
     },
     {
       "guia": "nota-entrada",
@@ -488,10 +656,28 @@
       "titulo": "Consultar a NF-e: situação, segunda via e arquivo"
     },
     {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "ANQ7yuiheS4",
+      "titulo": "Portal do contador: notas fiscais da empresa"
+    },
+    {
       "guia": "obrigacoes-e-exportacoes",
       "tipo": "video",
       "id": "tXrPyaRS3Uw",
       "titulo": "Guias GNRE: o imposto devido a outro estado"
+    },
+    {
+      "guia": "obrigacoes-e-exportacoes",
+      "tipo": "video",
+      "id": "7Mn9KpoZIJ4",
+      "titulo": "Exportação para o contador: o pacote do mês"
+    },
+    {
+      "guia": "obrigacoes-e-exportacoes",
+      "tipo": "video",
+      "id": "kAMbZHZvh-o",
+      "titulo": "Portal do contador: baixar os XMLs do cliente"
     },
     {
       "guia": "opcoes-de-venda",
@@ -512,6 +698,12 @@
       "titulo": "Fazer um orçamento e lançar uma venda"
     },
     {
+      "guia": "orcamento",
+      "tipo": "video",
+      "id": "j2KN_s5FU8A",
+      "titulo": "Orçamento: validade, impressão e aprovação"
+    },
+    {
       "guia": "os-impressa",
       "tipo": "video",
       "id": "4MciSbaWRQ8",
@@ -528,6 +720,12 @@
       "tipo": "video",
       "id": "4MciSbaWRQ8",
       "titulo": "Emitir uma ordem de serviço"
+    },
+    {
+      "guia": "os-operacao",
+      "tipo": "video",
+      "id": "IofaAcWw3lI",
+      "titulo": "Monitor de ordens de serviço: o andamento numa tela"
     },
     {
       "guia": "pdv",
@@ -554,6 +752,12 @@
       "titulo": "Emitir a NFC-e: a nota fiscal de consumidor"
     },
     {
+      "guia": "periodos-contabeis",
+      "tipo": "video",
+      "id": "lFZag8an6iI",
+      "titulo": "Fechamento do exercício: fechar o período contábil"
+    },
+    {
       "guia": "permissoes-grupo",
       "tipo": "video",
       "id": "qX-K71V2O40",
@@ -572,6 +776,12 @@
       "titulo": "Tabela de preços: um preço para cada tipo de cliente"
     },
     {
+      "guia": "pessoas",
+      "tipo": "video",
+      "id": "-mMPPqihqCw",
+      "titulo": "Limite de crédito: cadastrar e vender a prazo"
+    },
+    {
       "guia": "posicao-estoque",
       "tipo": "video",
       "id": "VT4kHZMO69U",
@@ -584,10 +794,22 @@
       "titulo": "Fazer o inventário do estoque"
     },
     {
+      "guia": "pre-venda",
+      "tipo": "video",
+      "id": "GQdpFqm4nRg",
+      "titulo": "Pré-venda: a ficha do balcão"
+    },
+    {
       "guia": "previsto-realizado",
       "tipo": "video",
       "id": "jj3-SElxC1A",
       "titulo": "Fluxo de caixa: o que vai entrar e o que vai sair"
+    },
+    {
+      "guia": "previsto-realizado",
+      "tipo": "video",
+      "id": "0w7TgtCdVy8",
+      "titulo": "Previsto × Realizado: o planejado contra o que aconteceu"
     },
     {
       "guia": "promocoes",
@@ -596,16 +818,40 @@
       "titulo": "Promoções: preço especial por período"
     },
     {
+      "guia": "relatorios",
+      "tipo": "video",
+      "id": "bVzCFLCKHbI",
+      "titulo": "B.I.: montar um relatório personalizado"
+    },
+    {
       "guia": "remessa-retorno",
       "tipo": "video",
       "id": "T-ZU7hhcPho",
       "titulo": "Contas a receber por boleto: emitir e receber"
     },
     {
+      "guia": "romaneio-de-entrega",
+      "tipo": "video",
+      "id": "KS6RxRqc5os",
+      "titulo": "Romaneio de entrega: montar a carga e entregar"
+    },
+    {
+      "guia": "saldos-bancarios",
+      "tipo": "video",
+      "id": "VgjBO9-CpXg",
+      "titulo": "Saldos bancários e extrato"
+    },
+    {
       "guia": "sped",
       "tipo": "video",
       "id": "d_XXyWStsMg",
       "titulo": "SPED: gerar e conferir a escrituração do mês"
+    },
+    {
+      "guia": "status-do-lead",
+      "tipo": "video",
+      "id": "MHfCx9a-wZY",
+      "titulo": "Monitor de leads: o funil do CRM numa tela"
     },
     {
       "guia": "tabela-preco",
@@ -630,6 +876,12 @@
       "tipo": "video",
       "id": "f_SHkJfjaDM",
       "titulo": "Registrar a devolução de uma venda"
+    },
+    {
+      "guia": "vales",
+      "tipo": "video",
+      "id": "YBiYpKMZX04",
+      "titulo": "Vales: vender, consultar e cancelar"
     },
     {
       "guia": "venda-operacao",
