@@ -8,6 +8,42 @@
       "titulo": "Conhecendo o Sis: menu, busca, tema e ajuda"
     },
     {
+      "guia": "atendimento",
+      "tipo": "video",
+      "id": "M9aZu4uon9s",
+      "titulo": "Lançar um atendimento"
+    },
+    {
+      "guia": "atendimento",
+      "tipo": "video",
+      "id": "IwYAYNAyvpA",
+      "titulo": "Agenda de atendimentos: marcar e remarcar horários"
+    },
+    {
+      "guia": "atributos",
+      "tipo": "video",
+      "id": "Y7_82V7YuDE",
+      "titulo": "Cadastrar produto com variações"
+    },
+    {
+      "guia": "baixas-a-pagar",
+      "tipo": "video",
+      "id": "epjCRtjE1QI",
+      "titulo": "Baixa de contas a pagar em detalhe"
+    },
+    {
+      "guia": "baixas-a-receber",
+      "tipo": "video",
+      "id": "ugzqX5k7zEk",
+      "titulo": "Baixa de contas a receber em detalhe"
+    },
+    {
+      "guia": "boletos",
+      "tipo": "video",
+      "id": "T-ZU7hhcPho",
+      "titulo": "Contas a receber por boleto: emitir e receber"
+    },
+    {
       "guia": "busca-por-topico",
       "tipo": "video",
       "id": "TuEfzdufX4M",
@@ -20,10 +56,40 @@
       "titulo": "Abrir e fechar o caixa"
     },
     {
+      "guia": "caixa",
+      "tipo": "video",
+      "id": "vkSdznTlECk",
+      "titulo": "Fechar o caixa pelo PDV"
+    },
+    {
+      "guia": "caixa",
+      "tipo": "video",
+      "id": "BTD8s2cDn4U",
+      "titulo": "Fechamento de caixa pelo ERP: conferir e fechar o turno"
+    },
+    {
+      "guia": "cartoes-a-receber",
+      "tipo": "video",
+      "id": "yg1vupxLOwM",
+      "titulo": "Baixa dos recebíveis do cartão"
+    },
+    {
       "guia": "catalogo-produtos",
       "tipo": "video",
       "id": "m0gsA4Ejd0I",
       "titulo": "Cadastrar produtos"
+    },
+    {
+      "guia": "catalogo-produtos",
+      "tipo": "video",
+      "id": "Y7_82V7YuDE",
+      "titulo": "Cadastrar produto com variações"
+    },
+    {
+      "guia": "catalogo-produtos",
+      "tipo": "video",
+      "id": "1q6AXC7WTO8",
+      "titulo": "Cadastrar um produto kit"
     },
     {
       "guia": "certificado-digital",
@@ -38,10 +104,58 @@
       "titulo": "Controle de perdas e estoque mínimo e máximo"
     },
     {
+      "guia": "cmv-contabil",
+      "tipo": "video",
+      "id": "U6itcb1Xy50",
+      "titulo": "CMV: o custo da mercadoria vendida"
+    },
+    {
+      "guia": "cmv-ficha-tecnica",
+      "tipo": "video",
+      "id": "U6itcb1Xy50",
+      "titulo": "CMV: o custo da mercadoria vendida"
+    },
+    {
+      "guia": "conferencia-de-caixas",
+      "tipo": "video",
+      "id": "BTD8s2cDn4U",
+      "titulo": "Fechamento de caixa pelo ERP: conferir e fechar o turno"
+    },
+    {
       "guia": "configuracao-dfe",
       "tipo": "video",
       "id": "ViDw_N8j2-I",
       "titulo": "Certificado digital e configuração de notas"
+    },
+    {
+      "guia": "configuracao-dfe",
+      "tipo": "video",
+      "id": "WLq61_EcdJ8",
+      "titulo": "Emitir a NFC-e: a nota fiscal de consumidor"
+    },
+    {
+      "guia": "consulta-nfse",
+      "tipo": "video",
+      "id": "Nnq_8f89mms",
+      "titulo": "NFS-e: nota de serviço avulsa e pela ordem de serviço"
+    },
+    {
+      "guia": "consulta-nfse",
+      "tipo": "video",
+      "id": "rLqdsvp7Kqk",
+      "titulo": "Cancelar uma NFS-e"
+    },
+    {
+      "guia": "consulta-vendas",
+      "tipo": "video",
+      "id": "6XHy3RCfo-o",
+      "titulo": "Emitir a nota fiscal pela venda"
+    },
+    {
+      "guia": "consulta-vendas",
+      "tipo": "video",
+      "id": "WLq61_EcdJ8",
+      "titulo": "Emitir a NFC-e: a nota fiscal de consumidor"
     },
     {
       "guia": "contas-pagar",
@@ -50,16 +164,94 @@
       "titulo": "Contas a receber e a pagar: lançar e dar baixa"
     },
     {
+      "guia": "contas-pagar",
+      "tipo": "video",
+      "id": "1kYlDCtSH5U",
+      "titulo": "Contas a pagar: o cadastro em detalhe"
+    },
+    {
+      "guia": "contas-pagar",
+      "tipo": "video",
+      "id": "epjCRtjE1QI",
+      "titulo": "Baixa de contas a pagar em detalhe"
+    },
+    {
       "guia": "contas-receber",
       "tipo": "video",
       "id": "os-tualIJl4",
       "titulo": "Contas a receber e a pagar: lançar e dar baixa"
     },
     {
+      "guia": "contas-receber",
+      "tipo": "video",
+      "id": "0czQV_ma4z0",
+      "titulo": "Contas a receber: o cadastro em detalhe"
+    },
+    {
+      "guia": "contas-receber",
+      "tipo": "video",
+      "id": "ugzqX5k7zEk",
+      "titulo": "Baixa de contas a receber em detalhe"
+    },
+    {
+      "guia": "convenios-cobranca",
+      "tipo": "video",
+      "id": "T-ZU7hhcPho",
+      "titulo": "Contas a receber por boleto: emitir e receber"
+    },
+    {
+      "guia": "cotacao-compra",
+      "tipo": "video",
+      "id": "rHH7lo9UI6A",
+      "titulo": "Cotação de compra: pedir preço a vários fornecedores"
+    },
+    {
+      "guia": "departamento-fiscal",
+      "tipo": "video",
+      "id": "3LmO8ieGBek",
+      "titulo": "Cadastrar um departamento fiscal"
+    },
+    {
+      "guia": "devolucao",
+      "tipo": "video",
+      "id": "f_SHkJfjaDM",
+      "titulo": "Registrar a devolução de uma venda"
+    },
+    {
+      "guia": "devolucao",
+      "tipo": "video",
+      "id": "TzuyN4VFMb0",
+      "titulo": "Venda com troca no pedido de venda"
+    },
+    {
+      "guia": "devolucao",
+      "tipo": "video",
+      "id": "Z9Jp7ZyCa1I",
+      "titulo": "Venda com troca no PDV"
+    },
+    {
       "guia": "dre",
       "tipo": "video",
       "id": "xkcxk1-kWPY",
       "titulo": "Ver o resultado: DRE e fluxo de caixa"
+    },
+    {
+      "guia": "dre",
+      "tipo": "video",
+      "id": "XE5lDg_BUWw",
+      "titulo": "DRE gerencial: o resultado da empresa em detalhe"
+    },
+    {
+      "guia": "entrada-avulsa",
+      "tipo": "video",
+      "id": "j0jbxT9b7_c",
+      "titulo": "Entrada de nota fiscal digitada: a nota avulsa que chegou no papel"
+    },
+    {
+      "guia": "etiquetas",
+      "tipo": "video",
+      "id": "ena5tMl43TM",
+      "titulo": "Imprimir etiquetas de produto"
     },
     {
       "guia": "fila-de-impressao",
@@ -74,6 +266,24 @@
       "titulo": "Ver o resultado: DRE e fluxo de caixa"
     },
     {
+      "guia": "fluxo-projetado",
+      "tipo": "video",
+      "id": "jj3-SElxC1A",
+      "titulo": "Fluxo de caixa: o que vai entrar e o que vai sair"
+    },
+    {
+      "guia": "gerencia-atendimento",
+      "tipo": "video",
+      "id": "dS40dxrsh68",
+      "titulo": "Monitor de atendimentos: o dia do salão numa tela"
+    },
+    {
+      "guia": "gnre-configuracao-por-uf",
+      "tipo": "video",
+      "id": "tXrPyaRS3Uw",
+      "titulo": "Guias GNRE: o imposto devido a outro estado"
+    },
+    {
       "guia": "grupos",
       "tipo": "video",
       "id": "qX-K71V2O40",
@@ -86,16 +296,58 @@
       "titulo": "Imprimir: impressoras e fila de impressão"
     },
     {
+      "guia": "inventario-estoque",
+      "tipo": "video",
+      "id": "qT5g6tHCX5o",
+      "titulo": "Fazer o inventário do estoque"
+    },
+    {
       "guia": "kardex",
       "tipo": "video",
       "id": "VT4kHZMO69U",
       "titulo": "Controle de perdas e estoque mínimo e máximo"
     },
     {
+      "guia": "kardex",
+      "tipo": "video",
+      "id": "wcRGBrorR3A",
+      "titulo": "Kardex: o histórico de cada produto"
+    },
+    {
+      "guia": "lancamentos-de-caixa",
+      "tipo": "video",
+      "id": "vJwaUQXMGU4",
+      "titulo": "Lançamentos de caixa: sangria, suprimento e despesa"
+    },
+    {
+      "guia": "layouts-de-etiqueta",
+      "tipo": "video",
+      "id": "LZDnUPvfa0M",
+      "titulo": "Configurar o layout das etiquetas"
+    },
+    {
+      "guia": "livro-caixa",
+      "tipo": "video",
+      "id": "-xZOmNfN010",
+      "titulo": "Relatórios financeiros: livro caixa e movimentação"
+    },
+    {
       "guia": "manifestacao-dfe",
       "tipo": "video",
       "id": "j4T68A-0ZC4",
       "titulo": "Dar entrada na nota do fornecedor"
+    },
+    {
+      "guia": "manifestacao-dfe",
+      "tipo": "video",
+      "id": "6UFEPttW28E",
+      "titulo": "Manifestação de DF-e: manifestar e dar entrada na nota"
+    },
+    {
+      "guia": "mdfe",
+      "tipo": "video",
+      "id": "fkT5jji0e-c",
+      "titulo": "MDF-e: o manifesto da carga"
     },
     {
       "guia": "menu-favoritos",
@@ -110,10 +362,76 @@
       "titulo": "Controle de perdas e estoque mínimo e máximo"
     },
     {
+      "guia": "movimentacao-avulsa",
+      "tipo": "video",
+      "id": "VPmHZ2B-Odo",
+      "titulo": "Movimentação avulsa de estoque"
+    },
+    {
+      "guia": "movimentacao-financeira",
+      "tipo": "video",
+      "id": "-xZOmNfN010",
+      "titulo": "Relatórios financeiros: livro caixa e movimentação"
+    },
+    {
+      "guia": "naturezas-operacao",
+      "tipo": "video",
+      "id": "TbGhalIOwVM",
+      "titulo": "Nota fiscal de devolução de compra"
+    },
+    {
+      "guia": "naturezas-operacao",
+      "tipo": "video",
+      "id": "tRuvOTRn0FQ",
+      "titulo": "Emitir uma nota fiscal avulsa"
+    },
+    {
+      "guia": "naturezas-operacao",
+      "tipo": "video",
+      "id": "xHn2r03kiNE",
+      "titulo": "Nota fiscal de remessa e retorno"
+    },
+    {
+      "guia": "nfse",
+      "tipo": "video",
+      "id": "Nnq_8f89mms",
+      "titulo": "NFS-e: nota de serviço avulsa e pela ordem de serviço"
+    },
+    {
+      "guia": "nfse",
+      "tipo": "video",
+      "id": "rLqdsvp7Kqk",
+      "titulo": "Cancelar uma NFS-e"
+    },
+    {
       "guia": "nota-entrada",
       "tipo": "video",
       "id": "j4T68A-0ZC4",
       "titulo": "Dar entrada na nota do fornecedor"
+    },
+    {
+      "guia": "nota-entrada",
+      "tipo": "video",
+      "id": "j0jbxT9b7_c",
+      "titulo": "Entrada de nota fiscal digitada: a nota avulsa que chegou no papel"
+    },
+    {
+      "guia": "nota-entrada",
+      "tipo": "video",
+      "id": "BGwhve4WWOY",
+      "titulo": "Entrada de nota fiscal pela importação do XML"
+    },
+    {
+      "guia": "nota-entrada",
+      "tipo": "video",
+      "id": "6UFEPttW28E",
+      "titulo": "Manifestação de DF-e: manifestar e dar entrada na nota"
+    },
+    {
+      "guia": "nota-entrada",
+      "tipo": "video",
+      "id": "TbGhalIOwVM",
+      "titulo": "Nota fiscal de devolução de compra"
     },
     {
       "guia": "nota-fiscal",
@@ -122,10 +440,118 @@
       "titulo": "Emitir a nota fiscal da venda"
     },
     {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "TbGhalIOwVM",
+      "titulo": "Nota fiscal de devolução de compra"
+    },
+    {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "6XHy3RCfo-o",
+      "titulo": "Emitir a nota fiscal pela venda"
+    },
+    {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "tRuvOTRn0FQ",
+      "titulo": "Emitir uma nota fiscal avulsa"
+    },
+    {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "xHn2r03kiNE",
+      "titulo": "Nota fiscal de remessa e retorno"
+    },
+    {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "NJ5c_pSriaQ",
+      "titulo": "Carta de correção da nota fiscal"
+    },
+    {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "cWVEvgKxwWw",
+      "titulo": "Inutilizar numeração da nota fiscal"
+    },
+    {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "BrKqx617QpI",
+      "titulo": "Cancelar uma NF-e"
+    },
+    {
+      "guia": "nota-fiscal",
+      "tipo": "video",
+      "id": "A6qvYeB49nI",
+      "titulo": "Consultar a NF-e: situação, segunda via e arquivo"
+    },
+    {
+      "guia": "obrigacoes-e-exportacoes",
+      "tipo": "video",
+      "id": "tXrPyaRS3Uw",
+      "titulo": "Guias GNRE: o imposto devido a outro estado"
+    },
+    {
+      "guia": "opcoes-de-venda",
+      "tipo": "video",
+      "id": "TzuyN4VFMb0",
+      "titulo": "Venda com troca no pedido de venda"
+    },
+    {
+      "guia": "opcoes-do-atendimento",
+      "tipo": "video",
+      "id": "IwYAYNAyvpA",
+      "titulo": "Agenda de atendimentos: marcar e remarcar horários"
+    },
+    {
       "guia": "orcamento",
       "tipo": "video",
       "id": "eqz3e5LKYGs",
       "titulo": "Fazer um orçamento e lançar uma venda"
+    },
+    {
+      "guia": "os-impressa",
+      "tipo": "video",
+      "id": "4MciSbaWRQ8",
+      "titulo": "Emitir uma ordem de serviço"
+    },
+    {
+      "guia": "os-operacao",
+      "tipo": "video",
+      "id": "Nnq_8f89mms",
+      "titulo": "NFS-e: nota de serviço avulsa e pela ordem de serviço"
+    },
+    {
+      "guia": "os-operacao",
+      "tipo": "video",
+      "id": "4MciSbaWRQ8",
+      "titulo": "Emitir uma ordem de serviço"
+    },
+    {
+      "guia": "pdv",
+      "tipo": "video",
+      "id": "cRd3kzKcQ6w",
+      "titulo": "Fazer uma venda no PDV"
+    },
+    {
+      "guia": "pdv",
+      "tipo": "video",
+      "id": "Z9Jp7ZyCa1I",
+      "titulo": "Venda com troca no PDV"
+    },
+    {
+      "guia": "pdv",
+      "tipo": "video",
+      "id": "vkSdznTlECk",
+      "titulo": "Fechar o caixa pelo PDV"
+    },
+    {
+      "guia": "pdv",
+      "tipo": "video",
+      "id": "WLq61_EcdJ8",
+      "titulo": "Emitir a NFC-e: a nota fiscal de consumidor"
     },
     {
       "guia": "permissoes-grupo",
@@ -140,10 +566,58 @@
       "titulo": "Cadastrar clientes e fornecedores"
     },
     {
+      "guia": "pessoas",
+      "tipo": "video",
+      "id": "yaqpNHesn-c",
+      "titulo": "Tabela de preços: um preço para cada tipo de cliente"
+    },
+    {
       "guia": "posicao-estoque",
       "tipo": "video",
       "id": "VT4kHZMO69U",
       "titulo": "Controle de perdas e estoque mínimo e máximo"
+    },
+    {
+      "guia": "posicao-estoque",
+      "tipo": "video",
+      "id": "qT5g6tHCX5o",
+      "titulo": "Fazer o inventário do estoque"
+    },
+    {
+      "guia": "previsto-realizado",
+      "tipo": "video",
+      "id": "jj3-SElxC1A",
+      "titulo": "Fluxo de caixa: o que vai entrar e o que vai sair"
+    },
+    {
+      "guia": "promocoes",
+      "tipo": "video",
+      "id": "AQ4J5_3e-so",
+      "titulo": "Promoções: preço especial por período"
+    },
+    {
+      "guia": "remessa-retorno",
+      "tipo": "video",
+      "id": "T-ZU7hhcPho",
+      "titulo": "Contas a receber por boleto: emitir e receber"
+    },
+    {
+      "guia": "sped",
+      "tipo": "video",
+      "id": "d_XXyWStsMg",
+      "titulo": "SPED: gerar e conferir a escrituração do mês"
+    },
+    {
+      "guia": "tabela-preco",
+      "tipo": "video",
+      "id": "yaqpNHesn-c",
+      "titulo": "Tabela de preços: um preço para cada tipo de cliente"
+    },
+    {
+      "guia": "teclas-do-pdv",
+      "tipo": "video",
+      "id": "cRd3kzKcQ6w",
+      "titulo": "Fazer uma venda no PDV"
     },
     {
       "guia": "usuarios",
@@ -152,10 +626,46 @@
       "titulo": "Grupos e permissões: quem pode o quê"
     },
     {
+      "guia": "vales",
+      "tipo": "video",
+      "id": "f_SHkJfjaDM",
+      "titulo": "Registrar a devolução de uma venda"
+    },
+    {
       "guia": "venda-operacao",
       "tipo": "video",
       "id": "eqz3e5LKYGs",
       "titulo": "Fazer um orçamento e lançar uma venda"
+    },
+    {
+      "guia": "venda-operacao",
+      "tipo": "video",
+      "id": "TzuyN4VFMb0",
+      "titulo": "Venda com troca no pedido de venda"
+    },
+    {
+      "guia": "venda-operacao",
+      "tipo": "video",
+      "id": "yaqpNHesn-c",
+      "titulo": "Tabela de preços: um preço para cada tipo de cliente"
+    },
+    {
+      "guia": "venda-operacao",
+      "tipo": "video",
+      "id": "6XHy3RCfo-o",
+      "titulo": "Emitir a nota fiscal pela venda"
+    },
+    {
+      "guia": "venda-operacao",
+      "tipo": "video",
+      "id": "WLq61_EcdJ8",
+      "titulo": "Emitir a NFC-e: a nota fiscal de consumidor"
+    },
+    {
+      "guia": "vinculos-produto-fornecedor",
+      "tipo": "video",
+      "id": "BGwhve4WWOY",
+      "titulo": "Entrada de nota fiscal pela importação do XML"
     }
   ]
 }
