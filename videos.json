@@ -140,6 +140,12 @@
       "titulo": "Cadastrar um produto kit"
     },
     {
+      "guia": "catalogo-produtos",
+      "tipo": "video",
+      "id": "JP4Q9Yy9lvE",
+      "titulo": "Compra em quilo, venda em metro: a bobina com conversão e lote"
+    },
+    {
       "guia": "categorias-plano",
       "tipo": "video",
       "id": "bfMSMRKClvI",
@@ -356,6 +362,12 @@
       "titulo": "Entrada de nota fiscal digitada: a nota avulsa que chegou no papel"
     },
     {
+      "guia": "entrada-avulsa",
+      "tipo": "video",
+      "id": "JP4Q9Yy9lvE",
+      "titulo": "Compra em quilo, venda em metro: a bobina com conversão e lote"
+    },
+    {
       "guia": "etiquetas",
       "tipo": "video",
       "id": "ena5tMl43TM",
@@ -486,6 +498,12 @@
       "tipo": "video",
       "id": "zCWQo1ObMxs",
       "titulo": "Livro razão: o movimento de cada conta"
+    },
+    {
+      "guia": "lotes-e-validade",
+      "tipo": "video",
+      "id": "JP4Q9Yy9lvE",
+      "titulo": "Compra em quilo, venda em metro: a bobina com conversão e lote"
     },
     {
       "guia": "manifestacao-dfe",
